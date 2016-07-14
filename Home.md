@@ -1,5 +1,5 @@
 <html><head><title>javablog</title><body>
-<h3> java program to check if number is even or odd</h3> 
+<h5> java program to check if number is even or odd</h5> 
 
 <h4><b>
 import java.util.*;  <br>
