@@ -1,7 +1,7 @@
 <html><head><title>javablog</title><body>
-<h4> java program to check if number is even or odd</h4> 
+<h3> java program to check if number is even or odd</h3> 
 
-<h2><b>
+<h4><b>
 import java.util.*;  <br>
 public class EvenOdd{  <br>
 public static void main(String[] args){  <br>
@@ -21,7 +21,7 @@ System.out.println(n+" is an odd number.");<br>
 }<br>
 }<br>
 
-</b></h2>
+</b></h4>
 </body>
 </head>
 <html>
